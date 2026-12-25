@@ -10,6 +10,10 @@ em Python (arranjo hardware-in-the-loop). Os dois se comunicam pelo cabo USB.
 **Autores:** Hebert Henrique, Gabriel Menezes e Gabriel Rocha
 **Professor:** Juracy Magalhães
 
+## Vídeo de demonstração
+
+▶️ [Assistir ao vídeo](video/demonstracao_piloto_automatico.mp4) (`video/demonstracao_piloto_automatico.mp4`)
+
 ## Estrutura
 
 | Pasta | Conteúdo |
@@ -18,7 +22,8 @@ em Python (arranjo hardware-in-the-loop). Os dois se comunicam pelo cabo USB.
 | `controlador_arduino_IP/` | Variante opcional (estrutura I-P), que reduz a ultrapassagem |
 | `simulador/` | `simulador_carro.py` (carro simulado com gráfico ao vivo) e `rodar_ensaios.py` (quatro ensaios automáticos) |
 | `projeto/` | `projeto_piloto_automatico.py`: cálculo dos ganhos pelo lugar das raízes e gráficos de projeto |
-| `docs/` | Relatório (PDF e Word), apresentação e vídeo de demonstração |
+| `docs/` | Relatório (PDF e Word) e apresentação |
+| `video/` | Vídeo de demonstração do Arduino controlando o carro simulado |
 
 ## Como funciona
 
